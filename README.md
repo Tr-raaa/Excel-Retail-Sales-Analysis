@@ -18,5 +18,4 @@ This repository contains an end-to-end data analysis project using Microsoft Exc
 
 ---
 
-Microsoft Excel Project
-Athira Tsaabitha
+Microsoft Excel Project || Athira Tsaabitha
