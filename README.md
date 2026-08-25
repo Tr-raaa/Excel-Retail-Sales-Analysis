@@ -8,7 +8,6 @@ This repository contains an end-to-end data analysis project using Microsoft Exc
 ## 📁 Repository Structure
 - `OgData_Superstore.csv` : Original Data.
 - `Sheet1.xlsx` : Raw & cleaned dataset along with Excel calculations & dashboard.
-- `ExcelProject_SuperStore.pdf` : Slide deck presentation summarizing the project findings.
 
 ---
 
